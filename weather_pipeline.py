@@ -8,7 +8,7 @@ import itertools
 #CITIES = itertools.cycle(["Toronto", "Paris", "Tokyo", "London", "Delhi"])
  
 def fetching_weather(city):
-    api_key = "3ceb8e01ed0488867dcf78188de15c8a"
+    api_key = "your key"
     url = f"http://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}"
 
     response = requests.get(url)
